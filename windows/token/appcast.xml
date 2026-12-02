@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Reinnoire certificat AlfaSign</title>
+    <description>Most recent changes with links to updates</description>
+    <language>en</language>
+    <item>
+      <title>Reinnoire certificat AlfaSign 1.0.0</title>
+      <pubDate>Wed, 02 Dec 2026 22:32:46 +02:00</pubDate>
+      <sparkle:version>1.0.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/alfatrust/alfasign-clients/releases/download/win-token-v1.0.0/AlfaSign-Reinnoire-1.0.0.exe" sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" length="64783232" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="od35X3/b1Kr/pRSxHg/C4RUqvMwxYJC9iHIrpJKOgxK8pX/QPH/5GkpVRkPXhp+SmfJcRlS3SNBsMVKCP8iLAQ==" />
+    </item>
+  </channel>
+</rss>
