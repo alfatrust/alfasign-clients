@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>AlfaCloud</title>
+    <description>Most recent changes with links to updates</description>
+    <language>en</language>
+    <item>
+      <title>AlfaCloud 1.0.0</title>
+      <pubDate>Wed, 02 Dec 2026 13:39:55 +02:00</pubDate>
+      <sparkle:version>1.0.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/alfatrust/alfasign-clients/releases/download/win-rest-v1.0.0/AlfaCloud-Setup-rest-arm64-1.0.0.exe" sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" length="9091920" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="OJBoqr7Zo5DeRQLq0is22vhe9WzTb04H+tOu3D/m19bf4uvPh3ubdk5+A8nUZNctSbpAHSrNVM2gBpONVc+qDQ==" />
+    </item>
+  </channel>
+</rss>
