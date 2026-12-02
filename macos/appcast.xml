@@ -1,0 +1,35 @@
+<?xml version="1.0" standalone="yes"?>
+<!--
+  alfacloud-appcast.xml — Sparkle update feed for AlfaCloud.
+
+  Do NOT edit <item> entries by hand. ./release.sh builds, notarizes, and
+  publishes each release: it appends a new <item> directly below the
+  @RELEASES@ marker, signs the feed, commits, and pushes. GitLab CI then
+  copies this file to macos/appcast.xml in the shared feed repo
+  alfatrust/alfasign-clients, served by GitHub Pages at
+  https://apps.alfasign.ro/macos/appcast.xml — the feed the installed app
+  polls (SUFeedURL in project.yml).
+
+  distribution/appcast.xml is the separate, frozen feed of the old AlfaSign
+  app (bundle ro.alfatrust.ksp). Sparkle cannot update AlfaSign to AlfaCloud
+  (different bundle id and app name), so that feed only carries the
+  "AlfaSign is now AlfaCloud" notice — see distribution/retire-alfasign-feed.sh.
+
+  An empty channel (no <item>s) is a valid feed — the app simply sees
+  "no update available".
+
+  The feed is EdDSA-signed: release.sh runs `sign_update` on it, which puts a
+  "sparkle-signatures" comment block at the very end. Any edit to this file
+  needs re-signing with sign_update (see release.sh step 7), or the
+  app ignores the feed's mandatory-update markers (<sparkle:criticalUpdate>,
+  see docs/UPDATES.md).
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>AlfaCloud</title>
+    <link>https://apps.alfasign.ro/macos/appcast.xml</link>
+    <description>AlfaCloud updates</description>
+    <language>en</language>
+    <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+  </channel>
+</rss>
