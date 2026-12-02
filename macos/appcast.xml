@@ -31,5 +31,40 @@
     <description>AlfaCloud updates</description>
     <language>en</language>
     <!-- @RELEASES@ : release.sh inserts each new <item> directly below this line. -->
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Wed, 02 Dec 2026 12:46:37 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Română</h3>
+<p><strong>AlfaCloud 1.0.0</strong> — prima versiune AlfaCloud, succesorul aplicației AlfaSign.</p>
+<ul>
+  <li><strong>AlfaSign se numește acum AlfaCloud.</strong> AlfaCloud se instalează separat (descărcați fișierul .dmg și trageți AlfaCloud în Aplicații). La prima pornire oprește vechiul AlfaSign, îi șterge datele (sesiune, PIN salvat, certificat) și vă propune să-l mutați la coș. Limba interfeței aleasă anterior se păstrează.</li>
+  <li><strong>Autentificare nouă, în browser:</strong> „Autentificare…" din bara de meniu deschide pagina de autentificare AlfaSign (cont, parolă sau passkey). Nu mai este nevoie de CNP. Dacă aveți mai multe certificate, alegeți unul la autentificare și îl puteți schimba oricând cu „Schimbă certificatul…".</li>
+  <li><strong>Rămâneți autentificat (Touch ID):</strong> după autentificare puteți alege să rămâneți conectat și după închiderea aplicației; sesiunea este deblocată cu Touch ID. Opțiunea se poate schimba din meniu („Ține-mă minte").</li>
+  <li><strong>Panou de semnare nou:</strong> afișează aplicația care cere semnătura, certificatul folosit și amprenta documentului. Introduceți PIN-ul certificatului, apoi codul SMS. Imediat după o confirmare recentă a autentificării, semnarea poate cere doar PIN-ul.</li>
+  <li><strong>PIN-ul nu mai este memorat:</strong> pentru siguranță, PIN-ul se introduce la fiecare semnătură.</li>
+  <li><strong>Actualizări obligatorii:</strong> când o actualizare este marcată ca obligatorie, semnarea rămâne blocată până la instalarea ei.</li>
+</ul>
+
+<h3>English</h3>
+<p><strong>AlfaCloud 1.0.0</strong> — the first AlfaCloud release, the successor of AlfaSign.</p>
+<ul>
+  <li><strong>AlfaSign is now called AlfaCloud.</strong> AlfaCloud installs separately (download the .dmg and drag AlfaCloud to Applications). On first launch it stops the old AlfaSign, deletes its data (session, saved PIN, certificate) and offers to move it to the Trash. Your interface language is kept.</li>
+  <li><strong>New sign-in in the browser:</strong> "Sign in…" in the menu bar opens the AlfaSign sign-in page (account, password or passkey). A CNP is no longer needed. If you have several certificates, you pick one at sign-in and can change it anytime with "Switch certificate…".</li>
+  <li><strong>Stay signed in (Touch ID):</strong> after signing in you can choose to stay signed in after the app quits; the session is unlocked with Touch ID. Change it from the menu ("Remember me").</li>
+  <li><strong>New signing panel:</strong> shows the app requesting the signature, the certificate in use and the document fingerprint. Enter the certificate PIN, then the SMS code. Right after a recent sign-in confirmation, signing may ask for the PIN only.</li>
+  <li><strong>The PIN is no longer remembered:</strong> for safety, you type the PIN for every signature.</li>
+  <li><strong>Mandatory updates:</strong> when an update is marked mandatory, signing stays blocked until it is installed.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/alfatrust/alfasign-clients/releases/download/mac-v1.0.0/AlfaCloud-1.0.0.zip" sparkle:edSignature="rgjAL/iQsHAeq//GO5mi5Zl3FQooTOhOL6A9VkSha2zq18HFDMJmdqqMVtyRPDA1MelSGskLHgEkdtyO7IhgAw==" length="2098893" type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
+<!-- sparkle-signatures:
+edSignature: Eg6/tw8sF7ZUNnNa++G6aDXaaq9njiKDLdvf4+GdDHXz2ZZRmb9s/7bGW1o44zT7kb30ffbNHvQ8UHawDluDDQ==
+length: 5365
+-->
