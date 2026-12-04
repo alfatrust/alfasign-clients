@@ -5,11 +5,12 @@
     <description>Most recent changes with links to updates</description>
     <language>en</language>
     <item>
-      <title>AlfaCloud 1.0.0</title>
-      <pubDate>Wed, 02 Dec 2026 14:26:07 +02:00</pubDate>
-      <sparkle:version>1.0.0</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/alfatrust/alfasign-clients/releases/download/win-rest-v1.0.0/AlfaCloud-Setup-rest-arm64-1.0.0.exe" sparkle:version="1.0.0" sparkle:shortVersionString="1.0.0" length="9094720" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="U7Kw+/KmqGq/9JvYy88UJlTak4D1BvGgCN9drSzWLb4EihpYLyW90b8hidBGaZP4uNOB/4XzIvYlxTkH388ZDQ==" />
+      <title>AlfaCloud 1.0.1</title>
+      <pubDate>Fri, 04 Dec 2026 19:33:48 +02:00</pubDate>
+      <sparkle:version>1.0.1</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:criticalUpdate />
+      <enclosure url="https://github.com/alfatrust/alfasign-clients/releases/download/win-rest-v1.0.1/AlfaCloud-Setup-rest-arm64-1.0.1.exe" sparkle:version="1.0.1" sparkle:shortVersionString="1.0.1" length="9035584" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="P16q0vzrFQv8bRZeRRL0tMYpfou1SkVoBLbH2GPHSKneGa8L1GSTbEMoJecZV+2ohS6qwTIeLPWtqMcgSX3FDQ==" />
     </item>
   </channel>
 </rss>
